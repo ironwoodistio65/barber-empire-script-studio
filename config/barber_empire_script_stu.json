@@ -1,0 +1,7 @@
+{
+  "package": "barber-empire-script-studio",
+  "target": "Barber Empire",
+  "version": "v2.8.1",
+  "arch": "x86_64",
+  "salt": "f2def2"
+}
